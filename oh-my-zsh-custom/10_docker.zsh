@@ -13,3 +13,8 @@ fi
 alias dcu="$dockercompose up"
 alias dspv='docker system prune --volumes=true'
 unset dockercompose
+
+if whence sbx > /dev/null
+then
+  source <(sbx completion zsh)
+fi
