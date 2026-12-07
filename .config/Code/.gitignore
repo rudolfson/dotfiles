@@ -14,6 +14,7 @@ DIPS
 GPUCache
 languagepacks.json
 Local Storage
+Local State
 logs
 machineid
 Network Persistent State
